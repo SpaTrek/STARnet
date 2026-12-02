@@ -1,6 +1,6 @@
 # STARnet
 **STARnet** is a spatiotemporal analytical framework designed to systematically uncover drug-induced functional recovery within complex disease networks by integrating single-cell and spatial transcriptomic data with network pharmacology.
-<img width="2073" height="1678" alt="figure--1" src="https://github.com/user-attachments/assets/57d3b751-1913-4656-9f9c-e4828fcca509" />
+<img width="2126" height="1577" alt="Figure1-01" src="https://github.com/user-attachments/assets/03cd09db-5cb6-4892-9857-304c5e1b3e25" />
 # Introduction to STARnet
 STARnet is a spatiotemporal analytical framework for systematically uncovering drug-induced functional recovery in complex diseases. It integrates single-cell and spatial transcriptomic data with network pharmacology modeling to enable unified, multi-scale, and multi-modal analysis.
 At spatiotemporal resolution, STARnet quantitatively characterizes drug-driven recovery patterns in biological networks, identifying key target cell populations and gene sets. In addition, it reveals synergistic relationships among cell types and target genes, highlighting critical genes, ligand–receptor pairs, and cell populations that cooperate within recovery-associated networks and pathways.
